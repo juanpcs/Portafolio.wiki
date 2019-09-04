@@ -1,0 +1,42 @@
+* Introduccion a la programacion orientada a objetos:
+
+Para empezar, POO, es un paradigma de programacion,lo que quiere decir un estilo fundamental de proramacion computacional. De los mas utilizados mundialmente. El cual se basa en modelar el mundo real como si fuera un objeto. 
+
+Dado que en la realidad todo esta formado tambien por objetos, se intenta plasmar esa misma idea en la POO, en la cual analizamos el problema a resolver, observando que objetos lo constituyen,o que objetos son necesarios para su solucion.Esto, ya que los obetos interactuan entre si ,en un orden especifico, para resolver los problema. Esta forma de trabajar las cosas como objetos, es lo que lo ha hecho tan popular.
+
+Para logra lograr esto, nos basaremos en algunos conceptos basicos de la POO, pero empezareos con los mas simples. Como que es un objeto en si. El cual, en cuanto a programacion se refiere, lo podremos ver como la instancia de una clase. Cabe recalcar que los objetos casi siempre van a ser compuestos. con esto, queremos decir, que un objeto estara compuesto por otros objetos, que cada uno de ellos, se construye a traves de una clase, donde la clase es el molde, por verlo de una forma mas general. 
+
+Los objetos, contaran con 2 componentes basicos, los cuales son, comportamientos o funciones(metodos), los cuales seran las acciones que puede realizar el objeto, por ejemplo, moverse, saltar,etc y por otro lado, los atributos(variables), que seran caracteristicas generales especificas de cada objeto, por ejemplo, color, edad, tamaño, etc.
+
+* Conceptos importantes de POO:
+
+Encapsulacion: Basicamente, es ocultar los detalles de implementacion que no es necesario que esten a la vista para cualquiera. Ademas de que el hecho de no colutar ciertos datos, tambien puede ocasionar futuros problemas. Un ejemplo de esto es que, hay atributos que no se necesita que se conozcan desde afuera. Por eso es que se definen atributos publicos, privados, protegidos, etc. Tambien se podria ver como, agarrar las fucionalidades especificas de una clase o un objeto y meterlas dentro de una caja, por dcirlo asi.
+
+Abstraccion: Es una vista de alto nivel de un objeto. O tambien se puede ver como, hacer una generalizacion de las caracteristicas de un objeto, o al menos de las principales, caracteristicas con las que ese objeto no puede dejar de contar. Pero, esto no sognifica que la representacion tenga que ser exacta, ya que lo que se busca, es una represntacion de sus caracterisiticas fundamentales, no de cada caracterisitica del objeto. Por ejemplo cuando nos imaginamos como es una casa l que debe tener esta para ser considerada casa.
+
+Herencia: Una clase puede heredar los atributos y metodos de otra clase padre. Es una concantenacion de las  caracteristicas de la clase, mas las de la clase padre. Una forma de ejemplificar esto, es en la vida real, cuando los objetos forman jerarquias. La herencia permite compartir metodos y atributos. Por ende, es una buena idea para reutilizar codigo.
+
+Polimorfismo:Es ejecutar una misma funcionalidad pero de forma distinta. La misma accion pero con comportamientos diferentes. Como un metodo, por ejemplo, puede tomar distintas formas, dependiendo de su implementacion y la clase donde este.Aqui entran a jugar factores, como la sobreescritura, la cual permitira heredar un metodo de otra clase y modificarlo a favor, en la clase presente.
+
+Modularidad: Es organizar los distintos componentes del programa en paquetes, o "packages" en java. Esto va mas dirigido a la forma de organizar las clases que se encuentran relacionadas entre si, o sea, agruparlas cada una por separado.
+
+* Distintas estructuras de control(Java):
+ * If:
+ * Else if:
+ * Do-while:
+ * While:
+ * For:
+ * Switch
+
+Arrays: Grupos de variables relacionadas que comparten al mismo tipo y nombre. Es posible almacenar cualquier tipo de datos en ellos. Es una estructura estatica, o sea que, su tamaño no cambia, solo manualmente. Solo es recomendable usarlos, si se mas o menos cuantos datos voy a utlizar. Declaracion: int[] Array = new int[]
+
+Matriz: Es un arreglo de 2 dimensiones. que esta formado por n filas y n columnas. Declaracion: int[][]matriz=new int[][]
+
+Vector:Estructura dinamica, cuando alcanza los 10 datos,su tamaño de duplica automaticamente.
+
+Clase abstracta: Combinacion de una clase y una interfase.
+
+Diagramas de clases:
+
+
+
