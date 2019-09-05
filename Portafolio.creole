@@ -26,17 +26,42 @@ Modularidad: Es organizar los distintos componentes del programa en paquetes, o 
  * Do-while:
  * While:
  * For:
- * Switch
+ * Switch:
 
 Arrays: Grupos de variables relacionadas que comparten al mismo tipo y nombre. Es posible almacenar cualquier tipo de datos en ellos. Es una estructura estatica, o sea que, su tamaño no cambia, solo manualmente. Solo es recomendable usarlos, si se mas o menos cuantos datos voy a utlizar. Declaracion: int[] Array = new int[]
 
 Matriz: Es un arreglo de 2 dimensiones. que esta formado por n filas y n columnas. Declaracion: int[][]matriz=new int[][]
 
-Vector:Estructura dinamica, cuando alcanza los 10 datos,su tamaño de duplica automaticamente.
+Vector:Estructura dinamica, que cuando alcanza los 10 datos,su tamaño de duplica automaticamente.
 
 Clase abstracta: Combinacion de una clase y una interfase.
 
-Diagramas de clases:
+Diagramas de clases:es un tipo de diagrama de estructura estática que describe la estructura de un sistema mostrando las clases del sistema, sus atributos, operaciones (o métodos), y las relaciones entre los objetos.
+
+Para su analisis y diseño se siguen los siguientes pasos:
+#1 identificar las clases involucradas.
+#2 identificar las asociaciones, o sea, las relaciones que hay entre cada uno de las clases.
+#3 identificar los atributos y metodos.
+
+* Patrones:
+
+Para empezar, un patron es algo que se ha determinado que funciona bien y es aplicable en varias circunstancias. El uso de patrones puede verse como una buena practica, como una solucion ya probada para un problema.
+Existe un catalogo de patrones, por decirlo asi, por lo cual hay que saber elegir el que mejr se adapte a nuestras necesidades.
+Los patrones pueden ser clasificados por 2 criterios, proposito y alcance.
+
+Proposito:
+
+{{https://informaticapc.com/patrones-de-diseno/images/tipos-de-patrones.jpg|ppp}}
+
+Ahora se hablara un poco sobre algunos de ellos. Por ejemplo, Singleton, el patron mas simple, el cual provee un punto de acceso global a una instancia. Busca asegurarse que una clase tenga solo una instancia. vale reclacar que no se puede instanciar una clase si el constructor es privado. Luego,Abstarct factory, que se podria entender com la analogia de que las fabricas sirven para ocultar cosas mas comlejas qeu hay debajo de ellas. Facade, que seria como tener una fachada que nos proporcione acceso a los distintos elementos del sistema. Adaptador, que seria convertir la interfase de una clase en otra interfaz que el cliente espera, es hacer algun tipo de conversion. 
+Los patrones de comportamiento basicamente sirven para reutilizar lo que ya tenemos. Su mejor ejempo es el famososo modelo vista controlador(MVC), el cual es uno de los patrones mas usados(de arquitectura). Este divide el sistema en tres partes separadas. Ademas se ha convertido en un estandar para desarrrollo web.
+
+* Estructuras de datos:
+
+
+
+
+
 
 
 
