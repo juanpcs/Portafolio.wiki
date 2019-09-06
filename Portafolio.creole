@@ -103,16 +103,61 @@ Es un método para estimar los recursos consumidos por un algoritmo. Dado un pro
 -Desarrollador
 -Tamaño de la entrada
 -Aplicaciones que están ejecutándose en el computador
--Comparar un algoritmo con otro
--Características de interés
--Tiempo del cpu
--Espacio en disco _memoria
--Ancho de banda
--Espacio de disco
+
+* Comparar un algoritmo con otro
+
+Características de interés:
+-Tiempo del cpu:que tanto tarda en ejecutarse 
+-Espacio en disco _memoria:cantidad de memoria que puede usar
+-Ancho de banda:que tanto está siendo usado el ancho de banda, o ancho de banda estable, para poder compararlo. 
+-Espacio de disco:que tanto espacio ocupa en el disco. 
 -Dispositivos periféricos
 
+ Good madure, bad neasure
+Empirico: benchmark
+Simulacional: simulates data, test cases
+Analytical:modelo matemático 
 
+Complejidad computaxional
+Clasifica los problemas computacionales de acuerdo a su dificultad 
+¿Cuál es el mejor enfoque? 
+Complejidad del tiempo, asociado con los tiempos de ejecución 
+Clasifica el monto de tiempo ocupado por un algoritmo
+Representa el algoritmo como una función del tamaño de la entrada 
+Se centra en operaciones dominantes, las cuales realizaran más operaciones "primitivas". 
+Es estimado por contando instrucciones elementarias
+Analiza el rango de crecimiento de la función 
 
+Que es tiempo? 
+Reloj de pared o tiempo real
+Tiempo del cpu
+Número de instrucciones ejecutadas 
+
+Velocidad del reloj
+Frecuencia del cpu al estar corriendo 
+Es medida en hertz o gigahertz
+Una frecuencia alta, es por un ratio de reloj alto(ciclos del reloj, por unidad de tiempo 
+
+Rendimiento del cpu 
+Ciclos por instrucción 
+Instrucciones por ciclo
+Instrucciones por segundo
+Instrucciones elementales
+Siempre toman el mismo tiempo, no tenemos que preocuparnos por que tantos ciclos ocupa la instrucción para ser ejecutada
+T es una variable, la cual depende de la arquitectura y hardware, representa el tiempo que ocupa un instrucción para ejecutarse
+
+Constante time instructions
+Operadores básicos de aritmética
+Bitwise operators
+Logical operators
+Saltos(devuelve valores) 
+
+Como calcular complejidades 
+El mejor escenario es donde se usan menos recursos
+El peor es donde se usan más recursos
+Y para el escenario promedio, es sacar el promedio de los resultados si estos varían 
+
+Big-O: una notación que expresa el tiempo computacional(complejidad) como el término en la funcion que incrementa más rápidamente relativo al tamaño del problema. 
 
 
 
