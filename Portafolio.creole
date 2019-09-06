@@ -28,17 +28,12 @@ Modularidad: Es organizar los distintos componentes del programa en paquetes, o 
  * For:
  * Switch:
 
-Arrays: Grupos de variables relacionadas que comparten al mismo tipo y nombre. Es posible almacenar cualquier tipo de datos en ellos. Es una estructura estatica, o sea que, su tamaño no cambia, solo manualmente. Solo es recomendable usarlos, si se mas o menos cuantos datos voy a utlizar. Declaracion: int[] Array = new int[]
+* Diagramas de clases:
 
-Matriz: Es un arreglo de 2 dimensiones. que esta formado por n filas y n columnas. Declaracion: int[][]matriz=new int[][]
-
-Vector:Estructura dinamica, que cuando alcanza los 10 datos,su tamaño de duplica automaticamente.
-
-Clase abstracta: Combinacion de una clase y una interfase.
-
-Diagramas de clases:es un tipo de diagrama de estructura estática que describe la estructura de un sistema mostrando las clases del sistema, sus atributos, operaciones (o métodos), y las relaciones entre los objetos.
+es un tipo de diagrama de estructura estática que describe la estructura de un sistema mostrando las clases del sistema, sus atributos, operaciones (o métodos), y las relaciones entre los objetos.
 
 Para su analisis y diseño se siguen los siguientes pasos:
+
 #1 identificar las clases involucradas.
 #2 identificar las asociaciones, o sea, las relaciones que hay entre cada uno de las clases.
 #3 identificar los atributos y metodos.
@@ -46,17 +41,74 @@ Para su analisis y diseño se siguen los siguientes pasos:
 * Patrones:
 
 Para empezar, un patron es algo que se ha determinado que funciona bien y es aplicable en varias circunstancias. El uso de patrones puede verse como una buena practica, como una solucion ya probada para un problema.
-Existe un catalogo de patrones, por decirlo asi, por lo cual hay que saber elegir el que mejr se adapte a nuestras necesidades.
+Existe un catalogo de patrones, por decirlo asi, por lo cual hay que saber elegir el que mejor se adapte a nuestras necesidades.
 Los patrones pueden ser clasificados por 2 criterios, proposito y alcance.
 
 Proposito:
 
 {{https://informaticapc.com/patrones-de-diseno/images/tipos-de-patrones.jpg|ppp}}
 
-Ahora se hablara un poco sobre algunos de ellos. Por ejemplo, Singleton, el patron mas simple, el cual provee un punto de acceso global a una instancia. Busca asegurarse que una clase tenga solo una instancia. vale reclacar que no se puede instanciar una clase si el constructor es privado. Luego,Abstarct factory, que se podria entender com la analogia de que las fabricas sirven para ocultar cosas mas comlejas qeu hay debajo de ellas. Facade, que seria como tener una fachada que nos proporcione acceso a los distintos elementos del sistema. Adaptador, que seria convertir la interfase de una clase en otra interfaz que el cliente espera, es hacer algun tipo de conversion. 
-Los patrones de comportamiento basicamente sirven para reutilizar lo que ya tenemos. Su mejor ejempo es el famososo modelo vista controlador(MVC), el cual es uno de los patrones mas usados(de arquitectura). Este divide el sistema en tres partes separadas. Ademas se ha convertido en un estandar para desarrrollo web.
+Se hablara un poco sobre algunos de ellos. Empezando con Singleton, el patron mas simple, el cual provee un punto de acceso global a una instancia. Busca asegurarse que una clase tenga solo una instancia. vale recalcar que no se puede instanciar una clase si el constructor es privado. 
+Luego,Abstarct factory, que se podria entender como la analogia de que las fabricas sirven para ocultar cosas mas comlejas que hay debajo de ellas. 
+Facade, que seria como tener una fachada que nos proporcione acceso a los distintos elementos del sistema. 
+Adaptador, que seria convertir la interfase de una clase en otra interfaz que el cliente espera, es hacer algun tipo de conversion. 
+Los patrones de comportamiento basicamente sirven para reutilizar lo que ya tenemos. Su mejor ejemplo es el famososo modelo vista controlador(MVC), el cual es uno de los patrones mas usados(de arquitectura). Este divide el sistema en tres partes separadas. Ademas se ha convertido en un estandar para desarrrollo web.
 
 * Estructuras de datos:
+
+Es una forma particular de organizar los datos en una computadora o programa.
+Ahora ,un conjunto de datos abstractos, es un set de objetos, junto con un set de operaciones. 
+Los tipos de datos abstractos ya son estructuras mas complejas, como listas, grafos, etc...
+Como cualquier otro tipo de datos, estas tienen operaciones como agregar, remover, entre otros.
+Las clases pueden ser usadas para implementar ADT´s. Pero cabe recalcar que ADT no es un concepto de orientacion a objetos. Ademas, a la hora de implementar una ADT hay que ser cuidadoso de no exponer los detalles de implementacion.
+
+Arrays: Grupos de variables relacionadas que comparten al mismo tipo y nombre. Es posible almacenar cualquier tipo de datos en ellos. Es una estructura estatica, o sea que, su tamaño no cambia, solo manualmente. Por ello, es recomendable usarlos, solo si se mas o menos cuantos datos voy a utlizar. Declaracion: int[] Array = new int[]
+
+Matriz: Es un arreglo de 2 dimensiones. El cual esta formado por n filas y n columnas. Declaracion: int[][]matriz=new int[][]
+
+Vector: Estructura dinamica, que cuando alcanza los 10 datos, su tamaño de duplica automaticamente.
+
+Listas enlazadas: Es una estructura lineal, parecida a un array, pero esta si puede aumentar o disminuir su tamaño, segun se quiera, puesto que es una estructura dinamica. Una lista de este tipo este formada por nodos, donde cada nodo esta enlazado al nodo siguiente, excepto el ultimo que va null.
+
+Lista Doblemente enlazada: Es una variacion de la lista simple, la ventaja es que esta puede recorrerse tambien secuencialmente hacia atras. O sea, nos permite avanzar y tambien devolvernos al nodo anterior. Esto ya que, ademas de tener una referencia al nodo siguiente cuenta con una al nodo anterior tambien.
+
+Listas circulares: Otra variacion de la lista, que nos permite ir del inicio hasta el final y luego devolvernos al inicio de una vez sin tener que recorrer devuelta todos los nodos de nuevo. Ya vistoen en el codigo, esto quiere decri que el ultimo nodo cuenta con una referencia al primero y el primero al ultimo nodo. Esta es bueno utilizarla cuando tenemos un problema que necesita recorrer ambos sentidos de forma rapida.
+
+Pilas: es una lista ordinal o estructura de datos en la que el modo de acceso a sus elementos es de tipo LIFO, o sea, el ultimo en entrar, es el primero en salir. Un ejemplo en la vida real seria una pila de platos, donde para lavarlo empezamos sacando el que esta mas arriba, no el del fondo. Tienen roles importantes en varias situaciones, los procesadores las usan de forma intensiva, por ejemplo.
+
+
+Todas están son estructuras de datos lineales:
+En arrays, métodos push, pop, y peek, la pila es una de las estructuras más sencillas que hay, es solo implementar 3 métodos. No es necesario tener su propia lista, está unlisked para eso por ejemplo.
+Un array ocupa menos memoria que una lista enlazada.
+Colas, fifo, first input, first output. El primer elemento que entra, es el primero en salir.
+Las listas enlazadas son elementos complejos que se encadenan entre sí, clases que van enlazadas entre sí. Cada elemento de la lista pueda contener cualquier tipo de datos.
+Listas circulares pueden devolverse del último al primero de una vez.
+- Soporta 3 operaciones principales, enqueue, añade un elemento al final del queue, dequeue elimina un elemento del frente, peek, obtiene el elemento de enfrente sin removerlo. Existen Colas de prioridad también. Los sistemas operativos hacen uno de los usos más completo de las Colas.
+-  Se incerta elemento al final de la cola y se saca el que está en frente.
+- Cola de prioridad, es una estructura de datos más especializada que una cola o una pila.
+Las pilas tienen 3 métodos, push para insertar, pop para eliminar, peek lee el elemtno sin eliminarlo de la pila. Pueden implementarse con arrays o con listas enlazadas. Pero sólo se pueden implementar esas 3 operaciones.
+En Colas tenemos las mismas funcionalidades casi. Y también se implementan como las pilas
+Colas de prioridad, los elemtos se insertan en la cola dependiendo de la prioridad que se les asigna. El dequeue ya no inserta al final si no a la primera que llegue.
+
+Que es un algoritmo, es una serie de pasos ordenados finitos para llevar a cabo a un tarea. Podemos probar su eficiencia mediante el tiempo de ejecución del código. No ambigüedad en cada paso, tiene una entrada bien definida. Tienen un salida, son efectivos llevan.a cabo sus propósitos, son deterministicos, es decir que su salida está definida por la entrada.
+Análisis de algoritmos: es un método para estimar los recursos consumidos por un algoritmo. Dado un problema, determinar cuál algoritmo es el mejor para resolver el problema, ver cuál consumo menos recursos es la idea.
+Porque utilizar una estructura antes que otra. Tiempos de respuestas que uno espera de los sistemas.
+
+Factores que afectan el tiempo de ejecución :
+Computer system(cpu, memory, disk)
+Compilador
+Lenguajes de programación
+Sistema operativo
+Desarrollador
+Tamaño de la entrada
+Aplicaciones que están ejecutándose en el computador
+Comparar un algoritmo con otro
+Características de interés
+Tiempo del cpu
+Espacio en disco _memoria
+Ancho de banda
+Espacio de disco
+Dispositivos periféricos
 
 
 
