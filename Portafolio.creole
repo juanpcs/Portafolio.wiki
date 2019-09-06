@@ -1,22 +1,22 @@
-* Introduccion a la programacion orientada a objetos:
+* Introducción a la programación orientada a objetos:
 
-Para empezar, POO, es un paradigma de programacion,lo que quiere decir un estilo fundamental de proramacion computacional. De los mas utilizados mundialmente. El cual se basa en modelar el mundo real como si fuera un objeto. 
+Para empezar, POO, es un paradigma de programación,lo que quiere decir un estilo fundamental de programación computacional. De los mas utilizados mundialmente. El cual se basa en modelar el mundo real como si fuera un objeto. 
 
-Dado que en la realidad todo esta formado tambien por objetos, se intenta plasmar esa misma idea en la POO, en la cual analizamos el problema a resolver, observando que objetos lo constituyen,o que objetos son necesarios para su solucion.Esto, ya que los obetos interactuan entre si ,en un orden especifico, para resolver los problema. Esta forma de trabajar las cosas como objetos, es lo que lo ha hecho tan popular.
+Dado que en la realidad todo esta formado también por objetos, se intenta plasmar esa misma idea en la POO, en la cual analizamos el problema a resolver, observando que objetos lo constituyen,o que objetos son necesarios para su solución. Esto, ya que los objetos interactuan entre si ,en un orden especifico, para resolver los problema. Esta forma de trabajar las cosas como objetos, es lo que lo ha hecho tan popular.
 
-Para logra lograr esto, nos basaremos en algunos conceptos basicos de la POO, pero empezareos con los mas simples. Como que es un objeto en si. El cual, en cuanto a programacion se refiere, lo podremos ver como la instancia de una clase. Cabe recalcar que los objetos casi siempre van a ser compuestos. con esto, queremos decir, que un objeto estara compuesto por otros objetos, que cada uno de ellos, se construye a traves de una clase, donde la clase es el molde, por verlo de una forma mas general. 
+Para logra lograr esto, nos basaremos en algunos conceptos básicos de la POO, pero empezaremos con los mas simples. Como que es un objeto en si. El cual, en cuanto a programación se refiere, lo podremos ver como la instancia de una clase. Cabe recalcar que los objetos casi siempre van a ser compuestos. con esto, queremos decir, que un objeto estará compuesto por otros objetos, que cada uno de ellos, se construye a través de una clase, donde la clase es el molde, por verlo de una forma mas general. 
 
-Los objetos, contaran con 2 componentes basicos, los cuales son, comportamientos o funciones(metodos), los cuales seran las acciones que puede realizar el objeto, por ejemplo, moverse, saltar,etc y por otro lado, los atributos(variables), que seran caracteristicas generales especificas de cada objeto, por ejemplo, color, edad, tamaño, etc.
+Los objetos, contaran con 2 componentes básicos, los cuales son, comportamientos o funciones(métodos), los cuales serán las acciones que puede realizar el objeto, por ejemplo, moverse, saltar,etc y por otro lado, los atributos(variables), que serán características generales especificas de cada objeto, por ejemplo, color, edad, tamaño, etc.
 
 * Conceptos importantes de POO:
 
-Encapsulacion: Basicamente, es ocultar los detalles de implementacion que no es necesario que esten a la vista para cualquiera. Ademas de que el hecho de no colutar ciertos datos, tambien puede ocasionar futuros problemas. Un ejemplo de esto es que, hay atributos que no se necesita que se conozcan desde afuera. Por eso es que se definen atributos publicos, privados, protegidos, etc. Tambien se podria ver como, agarrar las fucionalidades especificas de una clase o un objeto y meterlas dentro de una caja, por dcirlo asi.
+Encapsulacion: Básicamente, es ocultar los detalles de implementacion que no es necesario que estén a la vista para cualquiera. Ademas de que el hecho de no ocultar ciertos datos, también puede ocasionar futuros problemas. Un ejemplo de esto es que, hay atributos que no se necesita que se conozcan desde afuera. Por eso es que se definen atributos públicos, privados, protegidos, etc. También se podría ver como, agarrar las funcionalidades especificas de una clase o un objeto y meterlas dentro de una caja, por decirlo así.
 
-Abstraccion: Es una vista de alto nivel de un objeto. O tambien se puede ver como, hacer una generalizacion de las caracteristicas de un objeto, o al menos de las principales, caracteristicas con las que ese objeto no puede dejar de contar. Pero, esto no sognifica que la representacion tenga que ser exacta, ya que lo que se busca, es una represntacion de sus caracterisiticas fundamentales, no de cada caracterisitica del objeto. Por ejemplo cuando nos imaginamos como es una casa l que debe tener esta para ser considerada casa.
+Abstracción: Es una vista de alto nivel de un objeto. O también se puede ver como, hacer una generalización de las características de un objeto, o al menos de las principales, características con las que ese objeto no puede dejar de contar. Pero, esto no significa que la representación tenga que ser exacta, ya que lo que se busca, es una representación de sus características fundamentales, no de cada característica del objeto. Por ejemplo cuando nos imaginamos como es una casa l que debe tener esta para ser considerada casa.
 
-Herencia: Una clase puede heredar los atributos y metodos de otra clase padre. Es una concantenacion de las  caracteristicas de la clase, mas las de la clase padre. Una forma de ejemplificar esto, es en la vida real, cuando los objetos forman jerarquias. La herencia permite compartir metodos y atributos. Por ende, es una buena idea para reutilizar codigo.
+Herencia: Una clase puede heredar los atributos y métodos de otra clase padre. Es una concatenación de las  características de la clase, mas las de la clase padre. Una forma de ejemplificar esto, es en la vida real, cuando los objetos forman jerarquías. La herencia permite compartir métodos y atributos. Por ende, es una buena idea para reutilizar código.
 
-Polimorfismo:Es ejecutar una misma funcionalidad pero de forma distinta. La misma accion pero con comportamientos diferentes. Como un metodo, por ejemplo, puede tomar distintas formas, dependiendo de su implementacion y la clase donde este.Aqui entran a jugar factores, como la sobreescritura, la cual permitira heredar un metodo de otra clase y modificarlo a favor, en la clase presente.
+Polimorfismo:Es ejecutar una misma funcionalidad pero de forma distinta. La misma acción pero con comportamientos diferentes. Como un método, por ejemplo, puede tomar distintas formas, dependiendo de su implementacion y la clase donde este. Aquí entran a jugar factores, como la sobreescritura, la cual permitirá heredar un método de otra clase y modificarlo a favor, en la clase presente.
 
 Modularidad: Es organizar los distintos componentes del programa en paquetes, o "packages" en java. Esto va mas dirigido a la forma de organizar las clases que se encuentran relacionadas entre si, o sea, agruparlas cada una por separado.
 
@@ -31,27 +31,27 @@ Modularidad: Es organizar los distintos componentes del programa en paquetes, o 
 
 es un tipo de diagrama de estructura estática que describe la estructura de un sistema mostrando las clases del sistema, sus atributos, operaciones (o métodos), y las relaciones entre los objetos.
 
-Para su analisis y diseño se siguen los siguientes pasos:
+Para su análisis y diseño se siguen los siguientes pasos:
 
 #1 identificar las clases involucradas.
 #2 identificar las asociaciones, o sea, las relaciones que hay entre cada uno de las clases.
-#3 identificar los atributos y metodos.
+#3 identificar los atributos y métodos.
 
 * Patrones:
 
-Para empezar, un patron es algo que se ha determinado que funciona bien y es aplicable en varias circunstancias. El uso de patrones puede verse como una buena practica, como una solucion ya probada para un problema.
-Existe un catalogo de patrones, por decirlo asi, por lo cual hay que saber elegir el que mejor se adapte a nuestras necesidades.
-Los patrones pueden ser clasificados por 2 criterios, proposito y alcance.
+Para empezar, un patrón es algo que se ha determinado que funciona bien y es aplicable en varias circunstancias. El uso de patrones puede verse como una buena practica, como una solución ya probada para un problema.
+Existe un catalogo de patrones, por decirlo así, por lo cual hay que saber elegir el que mejor se adapte a nuestras necesidades.
+Los patrones pueden ser clasificados por 2 criterios, propósito y alcance.
 
-Proposito:
+Propósito:
 
 {{https://informaticapc.com/patrones-de-diseno/images/tipos-de-patrones.jpg|ppp}}
 
-Se hablara un poco sobre algunos de ellos. Empezando con Singleton, el patron mas simple, el cual provee un punto de acceso global a una instancia. Busca asegurarse que una clase tenga solo una instancia. vale recalcar que no se puede instanciar una clase si el constructor es privado. 
-Luego,Abstarct factory, que se podria entender como la analogia de que las fabricas sirven para ocultar cosas mas comlejas que hay debajo de ellas. 
+Se hablara un poco sobre algunos de ellos. Empezando con Singleton, el patrón mas simple, el cual provee un punto de acceso global a una instancia. Busca asegurarse que una clase tenga solo una instancia. vale recalcar que no se puede instanciar una clase si el constructor es privado. 
+Luego,Abstarct factory, que se podría entender como la analogía de que las fabricas sirven para ocultar cosas mas comlejas que hay debajo de ellas. 
 Facade, que seria como tener una fachada que nos proporcione acceso a los distintos elementos del sistema. 
-Adaptador, que seria convertir la interfase de una clase en otra interfaz que el cliente espera, es hacer algun tipo de conversion. 
-Los patrones de comportamiento basicamente sirven para reutilizar lo que ya tenemos. Su mejor ejemplo es el famososo modelo vista controlador(MVC), el cual es uno de los patrones mas usados(de arquitectura). Este divide el sistema en tres partes separadas. Ademas se ha convertido en un estandar para desarrrollo web.
+Adaptador, que seria convertir la interfase de una clase en otra interfaz que el cliente espera, es hacer algún tipo de conversión. 
+Los patrones de comportamiento básicamente sirven para reutilizar lo que ya tenemos. Su mejor ejemplo es el famoso modelo vista controlador(MVC), el cual es uno de los patrones mas usados(de arquitectura). Este divide el sistema en tres partes separadas. Ademas se ha convertido en un estándar para desarrollo web.
 
 * Estructuras de datos:
 
@@ -59,23 +59,23 @@ Es una forma particular de organizar los datos en una computadora o programa.
 Ahora ,un conjunto de datos abstractos, es un set de objetos, junto con un set de operaciones. 
 Los tipos de datos abstractos ya son estructuras mas complejas, como listas, grafos, etc...
 Como cualquier otro tipo de datos, estas tienen operaciones como agregar, remover, entre otros.
-Las clases pueden ser usadas para implementar ADT´s. Pero cabe recalcar que ADT no es un concepto de orientacion a objetos. Ademas, a la hora de implementar una ADT hay que ser cuidadoso de no exponer los detalles de implementacion.
+Las clases pueden ser usadas para implementar ADT´s. Pero cabe recalcar que ADT no es un concepto de orientación a objetos. Ademas, a la hora de implementar una ADT hay que ser cuidadoso de no exponer los detalles de implementacion.
 
-Arrays: Grupos de variables relacionadas que comparten al mismo tipo y nombre. Es posible almacenar cualquier tipo de datos en ellos. Es una estructura estatica, o sea que, su tamaño no cambia, solo manualmente. Por ello, es recomendable usarlos, solo si se mas o menos cuantos datos voy a utlizar. Algo a tener en cuenta, es que un array ocupa menos memoria que una lista enlazada. Los arrays utilizan los métodos push, pop, y peek, los cuales son metods basicos, para agregar, quitar y leer datos, respectivamente. Declaracion: int[] Array = new int[]
+Arrays: Grupos de variables relacionadas que comparten al mismo tipo y nombre. Es posible almacenar cualquier tipo de datos en ellos. Es una estructura estática, o sea que, su tamaño no cambia, solo manualmente. Por ello, es recomendable usarlos, solo si se mas o menos cuantos datos voy a utilizar. Algo a tener en cuenta, es que un array ocupa menos memoria que una lista enlazada. Los arrays utilizan los métodos push, pop, y peek, los cuales son metods basicos, para agregar, quitar y leer datos, respectivamente. Declaración: int[] Array = new int[]
 
-Matriz: Es un arreglo de 2 dimensiones. El cual esta formado por n filas y n columnas. Declaracion: int[][]matriz=new int[][]
+Matriz: Es un arreglo de 2 dimensiones. El cual esta formado por n filas y n columnas. Declaración: int[][]matriz=new int[][]
 
-Vector: Estructura dinamica, que cuando alcanza los 10 datos, su tamaño de duplica automaticamente.
+Vector: Estructura dinámica, que cuando alcanza los 10 datos, su tamaño de duplica automáticamente.
 
-Listas enlazadas: son elementos complejos que se encadenan entre sí, clases que van enlazadas entre sí. Donde cada elemento de la lista pueda contener cualquier tipo de datos. Es una estructura lineal, parecida a un array, pero esta si puede aumentar o disminuir su tamaño, segun se quiera, puesto que es una estructura dinamica. Una lista de este tipo este formada por nodos, donde cada nodo esta enlazado al nodo siguiente, excepto el ultimo que va null. 
+Listas enlazadas: son elementos complejos que se encadenan entre sí, clases que van enlazadas entre sí. Donde cada elemento de la lista pueda contener cualquier tipo de datos. Es una estructura lineal, parecida a un array, pero esta si puede aumentar o disminuir su tamaño, según se quiera, puesto que es una estructura dinámica. Una lista de este tipo este formada por nodos, donde cada nodo esta enlazado al nodo siguiente, excepto el ultimo que va null. 
 
-Lista Doblemente enlazada: Es una variacion de la lista simple, la ventaja es que esta puede recorrerse tambien secuencialmente hacia atras. O sea, nos permite avanzar y tambien devolvernos al nodo anterior. Esto ya que, ademas de tener una referencia al nodo siguiente cuenta con una al nodo anterior tambien.
+Lista Doblemente enlazada: Es una variación de la lista simple, la ventaja es que esta puede recorrerse también secuencialmente hacia atrás. O sea, nos permite avanzar y también devolvernos al nodo anterior. Esto ya que, ademas de tener una referencia al nodo siguiente cuenta con una al nodo anterior también.
 
-Listas circulares: Otra variacion de la lista, que nos permite ir del inicio hasta el final y luego devolvernos al inicio de una vez sin tener que recorrer devuelta todos los nodos de nuevo. Ya vistoen en el codigo, esto quiere decri que el ultimo nodo cuenta con una referencia al primero y el primero al ultimo nodo. Esta es bueno utilizarla cuando tenemos un problema que necesita recorrer ambos sentidos de forma rapida.
+Listas circulares: Otra variación de la lista, que nos permite ir del inicio hasta el final y luego devolvernos al inicio de una vez sin tener que recorrer devuelta todos los nodos de nuevo. Ya visto en en el código, esto quiere decir que el ultimo nodo cuenta con una referencia al primero y el primero al ultimo nodo. Esta es bueno utilizarla cuando tenemos un problema que necesita recorrer ambos sentidos de forma rápida.
 
 Pilas: es una lista ordinal o estructura de datos en la que el modo de acceso a sus elementos es de tipo LIFO, o sea, el ultimo en entrar, es el primero en salir. La pila es una de las estructuras más sencillas que hay, es solo implementar 3 métodos. Los cuales son, push para insertar, pop para eliminar y peek que lee el elemento sin eliminarlo de la pila. Pueden implementarse con arrays o con listas enlazadas. Pero sólo se pueden implementar esas 3 operaciones. Un ejemplo en la vida real seria una pila de platos, donde para lavarlo empezamos sacando el que esta mas arriba, no el del fondo. Tienen roles importantes en varias situaciones, los procesadores las usan de forma intensiva, por ejemplo.
 
-Colas: Una cola es una estructura de datos, caracterizada por ser una secuencia de elementos en la que la operación de inserción push se realiza por un extremo y la operación de extracción pull por el otro. También se le llama estructura FIFO, debido a que el primer elemento en entrar será también el primero en salir. En Colas tenemos casi las mismas funcionalidades que las pilase. Estas soportan 3 operaciones principales: enqueue, añade un elemento al final del queue, dequeue elimina un elemento del frente y peek, obtiene el elemento de enfrente sin removerlo. y estas también se implementan como las pilas. Un ejemplo en la vida real, seria la cola que hacemos en un banco o en cualquier lugar esperando que nos atiendan, el que llegoa antes a la cola, sera el primero en ser atendido, o sea, en salir de ella. Ademas, los sistemas operativos hacen uno de los usos más completo de las Colas.
+Colas: Una cola es una estructura de datos, caracterizada por ser una secuencia de elementos en la que la operación de inserción push se realiza por un extremo y la operación de extracción pull por el otro. También se le llama estructura FIFO, debido a que el primer elemento en entrar será también el primero en salir. En Colas tenemos casi las mismas funcionalidades que las pilase. Estas soportan 3 operaciones principales: enqueue, añade un elemento al final del queue, dequeue elimina un elemento del frente y peek, obtiene el elemento de enfrente sin removerlo. y estas también se implementan como las pilas. Un ejemplo en la vida real, seria la cola que hacemos en un banco o en cualquier lugar esperando que nos atiendan, el que llegó antes a la cola, sera el primero en ser atendido, o sea, en salir de ella. Ademas, los sistemas operativos hacen uno de los usos más completo de las Colas.
 
 Colas de prioridad: es una estructura de datos más especializada que una cola o una pila. Aqui los elementos se insertan en la cola dependiendo de la prioridad que se les asigna. El dequeue ya no inserta al final si no a la primera que llegue.
 
@@ -107,19 +107,21 @@ Es un método para estimar los recursos consumidos por un algoritmo. Dado un pro
 * Comparar un algoritmo con otro
 
 Características de interés:
--Tiempo del cpu:que tanto tarda en ejecutarse 
+-Tiempo del cpu: que tanto tarda en ejecutarse 
 -Espacio en disco _memoria:cantidad de memoria que puede usar
 -Ancho de banda:que tanto está siendo usado el ancho de banda, o ancho de banda estable, para poder compararlo. 
 -Espacio de disco:que tanto espacio ocupa en el disco. 
 -Dispositivos periféricos
 
- Good madure, bad neasure
-Empirico: benchmark
+ 
+Buenas medidas, malas medidas:
+Empírico: benchmark
 Simulacional: simulates data, test cases
-Analytical:modelo matemático 
+Analítico: modelo matemático 
 
-Complejidad computaxional
+Complejidad computacional:
 Clasifica los problemas computacionales de acuerdo a su dificultad 
+
 ¿Cuál es el mejor enfoque? 
 Complejidad del tiempo, asociado con los tiempos de ejecución 
 Clasifica el monto de tiempo ocupado por un algoritmo
@@ -128,7 +130,7 @@ Se centra en operaciones dominantes, las cuales realizaran más operaciones "pri
 Es estimado por contando instrucciones elementarias
 Analiza el rango de crecimiento de la función 
 
-Que es tiempo? 
+¿Que es tiempo? 
 Reloj de pared o tiempo real
 Tiempo del cpu
 Número de instrucciones ejecutadas 
@@ -136,9 +138,9 @@ Número de instrucciones ejecutadas
 Velocidad del reloj
 Frecuencia del cpu al estar corriendo 
 Es medida en hertz o gigahertz
-Una frecuencia alta, es por un ratio de reloj alto(ciclos del reloj, por unidad de tiempo 
+Una frecuencia alta, es por un ratio de reloj alto(ciclos del reloj, por unidad de tiempo )
 
-Rendimiento del cpu 
+Rendimiento del cpu: 
 Ciclos por instrucción 
 Instrucciones por ciclo
 Instrucciones por segundo
@@ -146,10 +148,10 @@ Instrucciones elementales
 Siempre toman el mismo tiempo, no tenemos que preocuparnos por que tantos ciclos ocupa la instrucción para ser ejecutada
 T es una variable, la cual depende de la arquitectura y hardware, representa el tiempo que ocupa un instrucción para ejecutarse
 
-Constante time instructions
+Instrucciones de tiempo constante:
 Operadores básicos de aritmética
-Bitwise operators
-Logical operators
+Operadores bitwise
+Operadores lógicos
 Saltos(devuelve valores) 
 
 Como calcular complejidades 
@@ -157,7 +159,7 @@ El mejor escenario es donde se usan menos recursos
 El peor es donde se usan más recursos
 Y para el escenario promedio, es sacar el promedio de los resultados si estos varían 
 
-Big-O: una notación que expresa el tiempo computacional(complejidad) como el término en la funcion que incrementa más rápidamente relativo al tamaño del problema.
+Big-O: una notación que expresa el tiempo computacional(complejidad) como el término en la función que incrementa más rápidamente relativo al tamaño del problema.
  
 
 Enviar link al usuario "antgonto" 
