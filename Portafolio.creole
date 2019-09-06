@@ -21,12 +21,11 @@ Polimorfismo:Es ejecutar una misma funcionalidad pero de forma distinta. La mism
 Modularidad: Es organizar los distintos componentes del programa en paquetes, o "packages" en java. Esto va mas dirigido a la forma de organizar las clases que se encuentran relacionadas entre si, o sea, agruparlas cada una por separado.
 
 * Distintas estructuras de control(Java):
- * If:
- * Else if:
- * Do-while:
- * While:
- * For:
- * Switch:
+ * If
+ * While
+ * Do-while
+ * For
+ * Switch
 
 * Diagramas de clases:
 
