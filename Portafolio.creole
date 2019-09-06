@@ -157,7 +157,8 @@ El mejor escenario es donde se usan menos recursos
 El peor es donde se usan más recursos
 Y para el escenario promedio, es sacar el promedio de los resultados si estos varían 
 
-Big-O: una notación que expresa el tiempo computacional(complejidad) como el término en la funcion que incrementa más rápidamente relativo al tamaño del problema. 
+Big-O: una notación que expresa el tiempo computacional(complejidad) como el término en la funcion que incrementa más rápidamente relativo al tamaño del problema.
+ 
 
 
 
