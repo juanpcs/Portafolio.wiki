@@ -162,7 +162,10 @@ Y para el escenario promedio, es sacar el promedio de los resultados si estos va
 Big-O: una notación que expresa el tiempo computacional(complejidad) como el término en la función que incrementa más rápidamente relativo al tamaño del problema.
  
 
-Enviar link al usuario "antgonto" 
+Selection sort, se va a ir seleccionando el elemento más bajo, mantener una segunda lista, ocupará memoria también 
 
-
+Bubble sort, este tiene un requerimiento computaciónal alto , cada vez que hace la comparación, va a empezar básicamente se va moviendo y se van intercambiando de una vez 
+Y luego vuelve a la posición inicial, no para hasta que se cumplanl las condiciones 
+Insertion Sort, se alinean los elementos, avanza hacia adelante pero se regresa y se va manteniendo el lugar donde se había quedado. Mantiene un pivote una posición de índice que va recordando y la compara con el siguiente, si el siguiente es menor lo empieza a devolver hasta ubicarlo y cuando termina, parte de donde quedó, por ejemplo si es mas pequeño lo mueve hasta el inicio, y luego parte de donde había quedado. 
+Quiz el viernes, luego miércoles y viernes
 
