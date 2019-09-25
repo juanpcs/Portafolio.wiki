@@ -175,4 +175,4 @@ Shell sort, es una generalización del ordenamiento por inserción, teniendo en 
 El algoritmo Shell sort mejora el ordenamiento por inserción comparando elementos separados por un espacio de varias posiciones. Esto permite que un elemento haga "pasos más grandes" hacia su posición esperada. Los pasos múltiples sobre los datos se hacen con tamaños de espacio cada vez más pequeños. El último paso del Shell sort es un simple ordenamiento por inserción, pero para entonces, ya está garantizado que los datos del vector están casi ordenados.
 
 Merge Sort:
-corta el array como en 2 partes y luego lo sigue subdividinedo hasta que llega a elementos de 1
+corta el array como en 2 partes y luego lo sigue subdividinedo hasta que llega a elementos de 1. 
