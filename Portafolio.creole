@@ -162,26 +162,60 @@ Y para el escenario promedio, es sacar el promedio de los resultados si estos va
 Big-O: una notación que expresa el tiempo computacional(complejidad) como el término en la función que incrementa más rápidamente relativo al tamaño del problema.
  
 
-Selection sort, se va a ir seleccionando el elemento más bajo, mantener una segunda lista, ocupará memoria también 
+**Selection sort**, se va a ir seleccionando el elemento más bajo, mantener una segunda lista, ocupará memoria también.
 
-Bubble sort, este tiene un requerimiento computaciónal alto , cada vez que hace la comparación, va a empezar básicamente se va moviendo y se van intercambiando de una vez 
-Y luego vuelve a la posición inicial, no para hasta que se cumplanl las condiciones 
-Insertion Sort, se alinean los elementos, avanza hacia adelante pero se regresa y se va manteniendo el lugar donde se había quedado. Mantiene un pivote una posición de índice que va recordando y la compara con el siguiente, si el siguiente es menor lo empieza a devolver hasta ubicarlo y cuando termina, parte de donde quedó, por ejemplo si es mas pequeño lo mueve hasta el inicio, y luego parte de donde había quedado. 
+Su funcionamiento es el siguiente:
+
+* Buscar el mínimo elemento de la lista
+* Intercambiarlo con el primero
+* Buscar el siguiente mínimo en el resto de la lista
+* Intercambiarlo con el segundo
+
+Y en general:
+
+* Buscar el mínimo elemento entre una posición i y el final de la lista
+* Intercambiar el mínimo con el elemento de la posición i
+
+**Bubble sort**, este tiene un requerimiento computaciónal alto , cada vez que hace la comparación, va a empezar básicamente se va moviendo y se van intercambiando de una vez 
+Y luego vuelve a la posición inicial, no para hasta que se cumplan las condiciones.
+
+Funciona revisando cada elemento de la lista que va a ser ordenada con el siguiente, intercambiándolos de posición si están en el orden equivocado. Es necesario revisar varias veces toda la lista hasta que no se necesiten más intercambios, lo cual significa que la lista está ordenada.
+
+**Insertion Sort**, se alinean los elementos, avanza hacia adelante pero se regresa y se va manteniendo el lugar donde se había quedado. Mantiene un pivote una posición de índice que va recordando y la compara con el siguiente, si el siguiente es menor lo empieza a devolver hasta ubicarlo y cuando termina, parte de donde quedó, por ejemplo si es mas pequeño lo mueve hasta el inicio, y luego parte de donde había quedado. 
+
+Inicialmente se tiene un solo elemento, que obviamente es un conjunto ordenado. Después, cuando hay k elementos ordenados de menor a mayor, se toma el elemento k+1 y se compara con todos los elementos ya ordenados, deteniéndose cuando se encuentra un elemento menor (todos los elementos mayores han sido desplazados una posición a la derecha) o cuando ya no se encuentran elementos (todos los elementos fueron desplazados y este es el más pequeño). En este punto se inserta el elemento k+1 debiendo desplazarse los demás elementos.
 
 Miercoles 19 se aplico una evaluacion-actividad 1-basada en la planificscion y adminitracion de proyectos
 
-Shell sort, es una generalización del ordenamiento por inserción, teniendo en cuenta dos observaciones: El ordenamiento por inserción es eficiente si la entrada está "casi ordenada". El ordenamiento por inserción es ineficiente, en general, porque mueve los valores sólo una posición cada vez.
+**Shell sort**, es una generalización del ordenamiento por inserción, teniendo en cuenta dos observaciones: El ordenamiento por inserción es eficiente si la entrada está "casi ordenada". El ordenamiento por inserción es ineficiente, en general, porque mueve los valores sólo una posición cada vez.
 
 El algoritmo Shell sort mejora el ordenamiento por inserción comparando elementos separados por un espacio de varias posiciones. Esto permite que un elemento haga "pasos más grandes" hacia su posición esperada. Los pasos múltiples sobre los datos se hacen con tamaños de espacio cada vez más pequeños. El último paso del Shell sort es un simple ordenamiento por inserción, pero para entonces, ya está garantizado que los datos del vector están casi ordenados.
 
-Merge Sort:
+**Merge Sort:**
 corta el array como en 2 partes y luego lo sigue subdividinedo hasta que llega a elementos de 1.
 
-Quick sort: divide el array a la mitad y lo utiliza como pivote, a partir del cual los elementos menores se organizarán a la izquierda y los elementos mayores se organizarán a la derecha del pivote
+Conceptualmente, el ordenamiento por mezcla funciona de la siguiente manera:
 
-Radix sort: tiene un enfoque diferente al resto de algoritmos
-Other algorithm see the key of each elemento as an atomic unit
-Radix sort dissambles the key into digits and arranges the data ítem according to the vale of the digits
+* Si la longitud de la lista es 0 ó 1, entonces ya está ordenada. En otro caso:
+* Dividir la lista desordenada en dos sublistas de aproximadamente la mitad del tamaño.
+* Ordenar cada sublista recursivamente aplicando el ordenamiento por mezcla.
+* Mezclar las dos sublistas en una sola lista ordenada.
+El ordenamiento por mezcla incorpora dos ideas principales para mejorar su tiempo de ejecución:
+
+* Una lista pequeña necesitará menos pasos para ordenarse que una lista grande.
+* Se necesitan menos pasos para construir una lista ordenada a partir de dos listas también ordenadas, que a partir de dos listas desordenadas. Por ejemplo, sólo será necesario entrelazar cada lista una vez que están ordenadas.
+
+**Quick sort:** divide el array a la mitad y lo utiliza como pivote, a partir del cual los elementos menores se organizarán a la izquierda y los elementos mayores se organizarán a la derecha del pivote.
+
+El algoritmo trabaja de la siguiente forma:
+
+* Elegir un elemento del conjunto de elementos a ordenar, al que llamaremos pivote.
+* Resituar los demás elementos de la lista a cada lado del pivote, de manera que a un lado queden todos los menores que él, y al otro los mayores. Los elementos iguales al pivote pueden ser colocados tanto a su derecha como a su izquierda, dependiendo de la implementación deseada. En este momento, el pivote ocupa exactamente el lugar que le corresponderá en la lista ordenada.
+* La lista queda separada en dos sublistas, una formada por los elementos a la izquierda del pivote, y otra por los elementos a su derecha.
+* Repetir este proceso de forma recursiva para cada sublista mientras éstas contengan más de un elemento. Una vez terminado este proceso todos los elementos estarán ordenados.
+
+**Radix sort**: tiene un enfoque diferente al resto de algoritmos,que ordena enteros procesando sus dígitos de forma individual. Existen dos clasificaciones de radix sort: el de dígito menos significativo (LSD) y el de dígito más significativo (MSD). Radix sort LSD procesa las representaciones de enteros empezando por el dígito menos significativo y moviéndose hacia el dígito más significativo. Radix sort MSD trabaja en sentido contrario.
+
 
 Búsqueda binaria:
 Finds a number in sorted array 
