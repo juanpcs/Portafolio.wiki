@@ -221,4 +221,7 @@ Búsqueda binaria:
 Finds a number in sorted array 
 Compares the input element con el elemento central del array
 El elemento hace un match y devuelve el índice del elemento
-Al final se tendrán 3 índices, inicial, central, final 
+Al final se tendrán 3 índices, inicial, central, final
+
+Los hash o funciones de resumen son algoritmos que consiguen crear a partir de una entrada (ya sea un texto, una contraseña o un archivo, por ejemplo) una salida alfanumérica de longitud normalmente fija que representa un resumen de toda la información que se le ha dado (es decir, a partir de los datos de la entrada crea una cadena que solo puede volverse a crear con esos mismos datos).
+
