@@ -225,3 +225,28 @@ Al final se tendrán 3 índices, inicial, central, final
 
 Los hash o funciones de resumen son algoritmos que consiguen crear a partir de una entrada (ya sea un texto, una contraseña o un archivo, por ejemplo) una salida alfanumérica de longitud normalmente fija que representa un resumen de toda la información que se le ha dado (es decir, a partir de los datos de la entrada crea una cadena que solo puede volverse a crear con esos mismos datos).
 
+Tiempo logaritmico
+Ejemplos binary search, insertar o eliminar un elemento en un heap
+Tiempo linear: O (n) 
+Ejemplos finding an ítem in an unsorted collection or an un balance tree
+Tiempo linearitmico:
+Ejemplos heapsort, Merge sort, Quick sort 
+Tiempo cuadratico(o) 2
+Reliazar un búsqueda linear en una matriz
+Insertion sort
+
+
+Estructuras de datos jerárquicas
+Los árboles y grafos se representan con matrices y con listas 
+Combina las ventajas de un array ordenado y de una lista enlazada 
+Búsquedas rápidas, insertar y eliminar rápido
+
+Un árbol consiste de nodos conectados por aristas, los nods son representados como círculos y las aristas como líneas conectando lo círculos.
+Tipos de árboles, árbol binario, heap trees, AVL, splay, B, B+, B*,espressiona trees  N-ary trees
+Aplicaciones 
+Algoritmos de compresión 
+Los compiladores usan árboles para representar expresiones sintácticas
+
+Un árbol sólo puede tener un raiz
+En un árbol si hay mas de un padre, se convierte en grafos. 
+Cualquier nodo puede tener varios hijos
