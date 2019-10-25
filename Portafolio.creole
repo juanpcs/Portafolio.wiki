@@ -250,3 +250,11 @@ Los compiladores usan árboles para representar expresiones sintácticas
 Un árbol sólo puede tener un raiz
 En un árbol si hay mas de un padre, se convierte en grafos. 
 Cualquier nodo puede tener varios hijos
+Splay tree cornell
+Movimiento zigzag, zag zig, y zig zig, zag zag y rotación simple 
+Splay tree operations
+Insertion, cuando un elemntobñnes insertado, un Splay es realizado
+Buscar:el último que se se mueve hacia la raíz, si la búsqueda es exitosa,
+Costo
+
+Arbol heap, puede experimentar algún tipo de cola de prioridad. 
