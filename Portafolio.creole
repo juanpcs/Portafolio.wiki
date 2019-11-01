@@ -257,4 +257,10 @@ Insertion, cuando un elemntobñnes insertado, un Splay es realizado
 Buscar:el último que se se mueve hacia la raíz, si la búsqueda es exitosa,
 Costo
 
-Arbol heap, puede experimentar algún tipo de cola de prioridad. 
+Arbol heap, puede experimentar algún tipo de cola de prioridad.
+ Operation de borrado Al remover el nodo con la llave máxima, o sea la raíz hay que reorganizar todo
+Operación de inserción
+Swapping se integcambian
+Árbol n-ario
+Aqui cada nodo puede tener n hijos, entonces cada nodo va a tener una lista. 
+B trees:
