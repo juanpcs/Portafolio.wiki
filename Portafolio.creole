@@ -263,4 +263,7 @@ Operación de inserción
 Swapping se integcambian
 Árbol n-ario
 Aqui cada nodo puede tener n hijos, entonces cada nodo va a tener una lista. 
-B trees:
+B trees: siempre está perfectamente balanceado, los nodos usualmente son llamados paginas
+B+trees:
+Expresión trees:una aplicación importante de los árboles binarios son los expression trees
+Este árbol tiene las siguientes propiedades, cada hoja es un operando, la raíz y los nodos internos son operadores, cada subarbol es una subexpresión 
