@@ -267,3 +267,4 @@ B trees: siempre está perfectamente balanceado, los nodos usualmente son llamad
 B+trees:
 Expresión trees:una aplicación importante de los árboles binarios son los expression trees
 Este árbol tiene las siguientes propiedades, cada hoja es un operando, la raíz y los nodos internos son operadores, cada subarbol es una subexpresión 
+Grafos, dag es un grafo ciclico dirigió, los grafos pueden ser representados mediante matrices o listas
