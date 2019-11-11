@@ -261,36 +261,59 @@ Los árboles constituyen estructuras de datos jerarquizados, y tienen multitud d
 
 Tipos de árboles, árbol binario, heap trees, AVL, splay, B, B+, B*,espressiona trees  N-ary trees
 
-∗ un árbol binario es una estructura de datos en
-la cual cada nodo siempre tiene un hijo
-izquierdo y un hijo derecho. No pueden tener
-más de dos hijos (de ahí el nombre "binario").
-Si algún hijo tiene como referencia a null, es
-decir que no almacena ningún dato, entonces
-este es llamado un nodo externo. En el caso
-contrario el hijo es llamado un nodo interno.
-Usos comunes de los árboles binarios son los
-árboles binarios de búsqueda, los montículos
-binarios y Codificación de Huffman.
+∗ Un árbol binario, es una estructura de datos en la cual cada nodo siempre tiene un hijo izquierdo y un hijo derecho. No pueden tener más de dos hijos (de ahí el nombre "binario").Si algún hijo tiene como referencia a null, es decir que no almacena ningún dato, entonces este es llamado un nodo externo. En el caso contrario el hijo es llamado un nodo interno.
+Usos comunes de los árboles binarios son los árboles binarios de búsqueda, los montículos binarios y Codificación de Huffman.
+
+* Árbol AVL es un tipo especial de árbol binario ideado por los matemáticos rusos Adelson-Velskii y Landis. Fue el primer árbol de búsqueda binario autobalanceable que se ideó. 
+Los árboles AVL están siempre equilibrados de tal modo que para todos los nodos, la altura de la rama izquierda no difiere en más de una unidad de la altura de la rama derecha. Gracias a esta forma de equilibrio (o balanceo), la complejidad de una búsqueda en uno de estos árboles se mantiene siempre en orden de complejidad O(log n). El factor de equilibrio puede ser almacenado directamente en cada nodo o ser computado a partir de las alturas de los
+subárboles.
+
+∗ Para conseguir esta propiedad de equilibrio, la inserción y el borrado de los nodos se ha de realizar de una forma
+especial. Si al realizar una operación de inserción o borrado se rompe la condición de equilibrio, hay que realizar una
+serie de rotaciones de los nodos.
+
+* Un Árbol biselado o Árbol Splay es un Árbol binario de búsqueda auto-balanceable, con la propiedad adicional de que a los elementos accedidos recientemente se accederá más rápidamente en accesos posteriores. Realiza operaciones básicas como pueden ser la inserción, la búsqueda y el borrado en un tiempo del orden de O(log n). Para muchas secuencias no uniformes de operaciones, el árbol biselado se comporta mejor que otros árboles de búsqueda, incluso cuando el patrón específico de la secuencia es desconocido. Esta estructura de datos fue inventada por Robert Tarjan y Daniel Sleator.
+
+Todas las operaciones normales de un árbol binario de búsqueda son combinadas con una operación básica, llamada biselación. Esta operación consiste en reorganizar el árbol para un cierto elemento, colocando éste en la raíz. Una manera de hacerlo es realizando primero una búsqueda binaria en el árbol para encontrar el elemento en cuestión y, a continuación, usar rotaciones de árboles de una manera específica para traer el elemento a la cima. Alternativamente, un algoritmo "de arriba abajo" puede combinar la búsqueda y la reorganización del árbol en una sola fase.
+
+* Un árbol heap, es una estructura de datos del tipo árbol con información perteneciente a un conjunto ordenado. Los montículos máximos tienen la característica de que cada nodo padre tiene un valor mayor que el de cualquiera de sus nodos hijos, mientras que en los montículos mínimos, el valor del nodo padre es siempre menor al de sus nodos hijos.
+
+Un árbol cumple la condición de montículo si satisface dicha condición y además es un árbol binario casi completo. Un árbol binario es completo cuando todos los niveles están llenos, con la excepción del último, que se llena desde la izquierda hacia la derecha.
+
+En un montículo de prioridad, el mayor elemento (o el menor, dependiendo de la relación de orden escogida) está siempre en el nodo raíz. Por esta razón, los montículos son útiles para implementar colas de prioridad. Una ventaja que poseen los montículos es que, por ser árboles completos, se pueden implementar usando arreglos (arrays), lo cual simplifica su codificación y libera al programador del uso de punteros. La eficiencia de las operaciones en los montículos es crucial en diversos algoritmos de recorrido
+
+* Los árboles-B o B-árboles son estructuras de datos de árbol que se encuentran comúnmente en las implementaciones de bases de datos y sistemas de archivos. Al igual que los árboles binarios de búsqueda, son árboles balanceados de búsqueda, pero cada nodo puede poseer más de dos hijos. Los árboles B mantienen los datos ordenados y las inserciones y eliminaciones se realizan en tiempo logarítmico amortizado.
+
+
+* Los árboles B+ son una variante de los árboles B, se diferencian  en que los arboles B+ toda la informacion se encuentra almacenada en las hojas. En la raíz y en las páginas internas se encuentran almacenado índices o claves para llegar a un dato.
+ 
+Principales características de los árboles B+ de orden m son:
+
+La raíz almacena como mínimo un dato y como máximo m-1 datos.
+La página raíz tiene como mínimo dos descendientes.
+Las páginas intermedias tienen como mínimo (m-1)/2(Parte entera) datos.
+Las páginas intermedias tienen como máximo m-1 datos.
+Todas las paginas hojas tienen la misma altura
+La información se encuentra ordenada.
+Toda la información se encuentra almacenada en  las páginas hoja, por lo que en las páginas internas se puede duplicar las claves.
+
+* Árbol n-ario,Es una estructura de datos donde cada nodo posee un numero indeterminado de hijos. es una estructura recursiva, y corresponde a la generalización de un árbol binario de cuyos nodos pueden desprenderse múltiples arboles binarios. las reglas que aplican a los arboles binarios pueden ser fácilmente transpoladas a los arboles n-arios así como los consejos base.
+
+Un árbol n-ario puede tomarse como un árbol de n elementos asociados a cada uno de sus componentes. se pueden encontrar 3 tipos de recorridos para este tipo de árbol:
+
+*in order
+*pre order
+*post order
 
 Un árbol sólo puede tener un raiz
 En un árbol si hay mas de un padre, se convierte en grafos. 
 Cualquier nodo puede tener varios hijos
-Splay tree cornell
-Movimiento zigzag, zag zig, y zig zig, zag zag y rotación simple 
-Splay tree operations
-Insertion, cuando un elemntobñnes insertado, un Splay es realizado
-Buscar:el último que se se mueve hacia la raíz, si la búsqueda es exitosa,
-Costo
 
-Arbol heap, puede experimentar algún tipo de cola de prioridad.
- Operation de borrado Al remover el nodo con la llave máxima, o sea la raíz hay que reorganizar todo
-Operación de inserción
-Swapping se integcambian
-Árbol n-ario
-Aqui cada nodo puede tener n hijos, entonces cada nodo va a tener una lista. 
-B trees: siempre está perfectamente balanceado, los nodos usualmente son llamados paginas
-B+trees:
-Expresión trees:una aplicación importante de los árboles binarios son los expression trees
+* Expresión trees, una aplicación importante de los árboles binarios son los expression trees. Los árboles de expresiones representan el código de nivel del lenguaje en forma de datos. Los datos se almacenan en una estructura con forma de árbol. Cada nodo del árbol de expresión representa una expresión, por ejemplo, una llamada al método o una operación binaria, como x < y.
+
 Este árbol tiene las siguientes propiedades, cada hoja es un operando, la raíz y los nodos internos son operadores, cada subarbol es una subexpresión 
-Grafos, dag es un grafo ciclico dirigió, los grafos pueden ser representados mediante matrices o listas
+
+
+Un árbol sólo puede tener un raíz, en un árbol si hay mas de un padre, se convierte en grafos. 
+
+* Grafos, los grafos igualmente pueden ser representados mediante matrices o listas. Desde un punto de vista intuitivo un grafo es un conjunto de nodos unidos por un conjunto de arcos. Un ejemplo de grafo que podemos encontrar en la vida real es el de un plano de trenes. El plano de trenes está compuesto por varias estaciones (nodos) y los recorridos entre las estaciones (arcos) constituyen las líneas del trazado.
