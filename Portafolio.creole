@@ -185,8 +185,6 @@ Funciona revisando cada elemento de la lista que va a ser ordenada con el siguie
 
 Inicialmente se tiene un solo elemento, que obviamente es un conjunto ordenado. Después, cuando hay k elementos ordenados de menor a mayor, se toma el elemento k+1 y se compara con todos los elementos ya ordenados, deteniéndose cuando se encuentra un elemento menor (todos los elementos mayores han sido desplazados una posición a la derecha) o cuando ya no se encuentran elementos (todos los elementos fueron desplazados y este es el más pequeño). En este punto se inserta el elemento k+1 debiendo desplazarse los demás elementos.
 
-Miercoles 19 se aplico una evaluacion-actividad 1-basada en la planificscion y adminitracion de proyectos
-
 **Shell sort**, es una generalización del ordenamiento por inserción, teniendo en cuenta dos observaciones: El ordenamiento por inserción es eficiente si la entrada está "casi ordenada". El ordenamiento por inserción es ineficiente, en general, porque mueve los valores sólo una posición cada vez.
 
 El algoritmo Shell sort mejora el ordenamiento por inserción comparando elementos separados por un espacio de varias posiciones. Esto permite que un elemento haga "pasos más grandes" hacia su posición esperada. Los pasos múltiples sobre los datos se hacen con tamaños de espacio cada vez más pequeños. El último paso del Shell sort es un simple ordenamiento por inserción, pero para entonces, ya está garantizado que los datos del vector están casi ordenados.
@@ -217,35 +215,63 @@ El algoritmo trabaja de la siguiente forma:
 **Radix sort**: tiene un enfoque diferente al resto de algoritmos,que ordena enteros procesando sus dígitos de forma individual. Existen dos clasificaciones de radix sort: el de dígito menos significativo (LSD) y el de dígito más significativo (MSD). Radix sort LSD procesa las representaciones de enteros empezando por el dígito menos significativo y moviéndose hacia el dígito más significativo. Radix sort MSD trabaja en sentido contrario.
 
 
-Búsqueda binaria:
-Finds a number in sorted array 
-Compares the input element con el elemento central del array
-El elemento hace un match y devuelve el índice del elemento
-Al final se tendrán 3 índices, inicial, central, final
+**Búsqueda binaria:**
 
+la búsqueda binaria, también conocida como búsqueda de intervalo medio1​ o búsqueda logarítmica,2​ es un algoritmo de búsqueda que encuentra la posición de un valor en un array ordenado.3​4​ Compara el valor con el elemento en el medio del array, si no son iguales, la mitad en la cual el valor no puede estar es eliminada y la búsqueda continúa en la mitad restante hasta que el valor se encuentre.
+
+La búsqueda binaria es computada en el peor de los casos en un tiempo logarítmico, realizando O(log n) comparaciones, donde n es el número de elementos del arreglo y log es el logaritmo. La búsqueda binaria requiere solamente O(1) en espacio, es decir, que el espacio requerido por el algoritmo es el mismo para cualquier cantidad de elementos en el array.5​ Aunque estructuras de datos especializadas en la búsqueda rápidas como las tablas hash pueden ser más eficientes, la búsqueda binaria se aplica a un amplio rango de problemas de búsqueda.
+
+**Funciones hash:**
 Los hash o funciones de resumen son algoritmos que consiguen crear a partir de una entrada (ya sea un texto, una contraseña o un archivo, por ejemplo) una salida alfanumérica de longitud normalmente fija que representa un resumen de toda la información que se le ha dado (es decir, a partir de los datos de la entrada crea una cadena que solo puede volverse a crear con esos mismos datos).
 
-Tiempo logaritmico
+**Notación Big-O y tasa de crecimiento de funciones:**
+
+La notación Big-O se usa para clasificar los algoritmos de acuerdo a cómo crecen sus requisitos de tiempo de ejecución o espacio a medida que aumenta el tamaño de entrada. 
+Caracteriza las funciones de acuerdo con sus tasas de crecimiento: diferentes funciones con la misma tasa de crecimiento pueden representarse usando la misma notación O.
+Esta notación es la base para poder realizar las validaciones de complejidad de los distinto algoritmos, además de que nos permite graficar la complejidad del algoritmo.
+
+Ejemplos para cada tiempo:
+
+Tiempo logarítmico
 Ejemplos binary search, insertar o eliminar un elemento en un heap
 Tiempo linear: O (n) 
-Ejemplos finding an ítem in an unsorted collection or an un balance tree
+Ejemplos encontrar un artículo en una colección sin clasificar o en un árbol equilibrado
 Tiempo linearitmico:
 Ejemplos heapsort, Merge sort, Quick sort 
 Tiempo cuadratico(o) 2
-Reliazar un búsqueda linear en una matriz
-Insertion sort
+Realizar un búsqueda linear en una matriz, Insertion sort
 
 
-Estructuras de datos jerárquicas
-Los árboles y grafos se representan con matrices y con listas 
-Combina las ventajas de un array ordenado y de una lista enlazada 
-Búsquedas rápidas, insertar y eliminar rápido
+----
 
-Un árbol consiste de nodos conectados por aristas, los nods son representados como círculos y las aristas como líneas conectando lo círculos.
+**Estructuras de datos jerárquicas**
+Estas estructuras están representadas básicamente por los arboles y grafos. Los árboles y grafos pueden ser representados con matrices o con listas. Estos combinan las ventajas de un array ordenado y de una lista enlazada, búsquedas rápidas, insertar y eliminar rápido.
+
+**Arboles**
+
+Una estructura de datos de árbol se puede definir de forma recursiva (localmente) como una colección de nodos (a partir de un nodo raíz), donde cada nodo es una estructura de datos con un valor, junto con una lista de referencias a los nodos (los hijos) , con la condición de que ninguna referencia esté duplicada ni que ningún nodo apunte a la raíz.
+Un árbol consiste de nodos conectados por aristas, donde los nodos son representados como círculos y las aristas como líneas conectando lo círculos. 
+
+Los árboles constituyen estructuras de datos jerarquizados, y tienen multitud de aplicaciones, como por ejemplo:
+
+• Análisis de circuitos, Representación de estructuras de fórmulas matemáticas
+• Organización de datos en bases de datos
+• Representación de la estructura sintáctica en compiladores.
+• En muchas otras áreas de las ciencias del computador.
+
 Tipos de árboles, árbol binario, heap trees, AVL, splay, B, B+, B*,espressiona trees  N-ary trees
-Aplicaciones 
-Algoritmos de compresión 
-Los compiladores usan árboles para representar expresiones sintácticas
+
+∗ un árbol binario es una estructura de datos en
+la cual cada nodo siempre tiene un hijo
+izquierdo y un hijo derecho. No pueden tener
+más de dos hijos (de ahí el nombre "binario").
+Si algún hijo tiene como referencia a null, es
+decir que no almacena ningún dato, entonces
+este es llamado un nodo externo. En el caso
+contrario el hijo es llamado un nodo interno.
+Usos comunes de los árboles binarios son los
+árboles binarios de búsqueda, los montículos
+binarios y Codificación de Huffman.
 
 Un árbol sólo puede tener un raiz
 En un árbol si hay mas de un padre, se convierte en grafos. 
