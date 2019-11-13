@@ -317,3 +317,11 @@ Este árbol tiene las siguientes propiedades, cada hoja es un operando, la raíz
 Un árbol sólo puede tener un raíz, en un árbol si hay mas de un padre, se convierte en grafos. 
 
 * Grafos, los grafos igualmente pueden ser representados mediante matrices o listas. Desde un punto de vista intuitivo un grafo es un conjunto de nodos unidos por un conjunto de arcos. Un ejemplo de grafo que podemos encontrar en la vida real es el de un plano de trenes. El plano de trenes está compuesto por varias estaciones (nodos) y los recorridos entre las estaciones (arcos) constituyen las líneas del trazado.
+
+* Algoritmo de floyd:
+
+Este algoritmo, descrito en 1959 por Bernard Roy, es un algoritmo de análisis sobre grafos para encontrar el camino mínimo en grafos dirigidos ponderados. El algoritmo encuentra el camino entre todos los pares de vértices en una única ejecución. 
+Este es un ejemplo de programación dinámica. 
+
+{{https://www.google.com/search?q=algoritmo+de+floyd&oq=algoritmo+de+f&aqs=chrome.2.69i57j0l3.9431j0j9&client=ms-android-huawei-rev1&sourceid=chrome-mobile&ie=UTF-8#imgrc=PRrFSLJmwKiLnM:|Ejemplo}}
+
