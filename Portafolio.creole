@@ -325,3 +325,4 @@ Este es un ejemplo de programación dinámica.
 
 {{https://www.google.com/search?q=algoritmo+de+floyd&oq=algoritmo+de+f&aqs=chrome.2.69i57j0l3.9431j0j9&client=ms-android-huawei-rev1&sourceid=chrome-mobile&ie=UTF-8#imgrc=PRrFSLJmwKiLnM:|Ejemplo}}
 
+{{https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRwNix28Sjw4%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DRwNix28Sjw4&docid=lbT29BTayNS-TM&tbnid=PRrFSLJmwKiLnM%3A&vet=1&w=1280&h=720&source=sh%2Fx%2Fim|Ejemplo}}
